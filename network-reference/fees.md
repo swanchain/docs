@@ -57,7 +57,7 @@ Click on the "Save" button to confirm your new settings.
 
 #### 7. Complete the Transaction
 
-Now, you can proceed with confirming your transaction. You should notice a significant reduction in the gas fee. You can also visit [swanscan.io](https://swanscan.io) to check your transaction fee. &#x20;
+Now, you can proceed with confirming your transaction. You should notice a significant reduction in the gas fee. You can also visit [mainnet-explorer.swanchain.io](https://mainnet-explorer.swanchain.io) to check your transaction fee. &#x20;
 
 <figure><img src="../.gitbook/assets/Max fee 0.00000018 SETH.png" alt="" width="375"><figcaption></figcaption></figure>
 
