@@ -21,7 +21,7 @@ API base URL for OpenAI-compatible clients: `https://api.swanchain.io/v1`. See t
 |---|---|
 | Website | [https://www.swanchain.io](https://www.swanchain.io) |
 | GitHub | [https://github.com/swanchain](https://github.com/swanchain) |
-| Block explorer (mainnet) | [https://swanscan.io](https://swanscan.io) |
+| Block explorer (mainnet) | [https://mainnet-explorer.swanchain.io](https://mainnet-explorer.swanchain.io) |
 | Network reference | [Network Info](../network-reference/readme/README.md) · [Contract Addresses](../network-reference/contract-addresses.md) |
 | Business partnership | business@swanchain.io |
 

@@ -100,7 +100,7 @@ Read [swan-provider-income.md](../../../core-concepts/token/swan-provider-income
 
 #### 4.2 Viewing UBI tasks
 
-Check the transaction list of the beneficiary account on the blockchain explorer: [https://swanscan.io](https://swanscan.io).
+Check the transaction list of the beneficiary account on the blockchain explorer: [https://mainnet-explorer.swanchain.io](https://mainnet-explorer.swanchain.io).
 
 Alternatively, you can use the CP command to view UBI tasks:
 

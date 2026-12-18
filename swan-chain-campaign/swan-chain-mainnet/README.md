@@ -51,7 +51,7 @@ Note: The test token for the mainnet (SWAN Credit) is not connected to the rewar
 
 In the mainnet phase, we will update the UI/UX of the old explorer website to a new, more user-friendly design. The new site will offer faster and more accurate updates, making it easier for users, developers, and computing providers to track Swan Chain's on-chain metric.
 
-Here is the new Swan Explorer: [https://mainnet-explorer.swanchain.io](https://mainnet-explorer.swanchain.io) or [https://swanscan.io/](https://swanscan.io/)
+Here is the new Swan Explorer: [https://mainnet-explorer.swanchain.io](https://mainnet-explorer.swanchain.io)
 
 ***
 
